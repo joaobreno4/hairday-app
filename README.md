@@ -1,10 +1,10 @@
-# ✂️ HairDay — Agendamentos
+# HairDay — Agendamentos
 
 Aplicação de gerenciamento de agendamentos para barbearia, desenvolvida como primeiro desafio da **Formação React 2025** da [Rocketseat](https://rocketseat.com.br/).
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 - [React 19](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
@@ -13,7 +13,7 @@ Aplicação de gerenciamento de agendamentos para barbearia, desenvolvida como p
 
 ---
 
-## 💡 Funcionalidades
+## Funcionalidades
 
 - ✅ Listagem de agendamentos separados por período (Manhã, Tarde e Noite)
 - ✅ Adição de novos agendamentos via formulário na sidebar
@@ -23,7 +23,7 @@ Aplicação de gerenciamento de agendamentos para barbearia, desenvolvida como p
 
 ---
 
-## 🗂️ Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 src/
@@ -43,7 +43,7 @@ src/
 
 ---
 
-## ⚙️ Como rodar localmente
+## Como rodar localmente
 
 ```bash
 # Clone o repositório
@@ -63,7 +63,7 @@ Acesse em: [http://localhost:5173](http://localhost:5173)
 
 ---
 
-## 📐 Regras de Negócio
+## Regras de Negócio
 
 | Período | Horário        |
 |---------|----------------|
@@ -73,6 +73,8 @@ Acesse em: [http://localhost:5173](http://localhost:5173)
 
 ---
 
-## 📝 Licença
+## Licença
 
 Este projeto foi desenvolvido para fins educacionais.
+
+Criado por João Breno
