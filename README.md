@@ -1,73 +1,78 @@
-# React + TypeScript + Vite
+# ✂️ HairDay — Agendamentos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação de gerenciamento de agendamentos para barbearia, desenvolvida como primeiro desafio da **Formação React 2025** da [Rocketseat](https://rocketseat.com.br/).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tecnologias
 
-## React Compiler
+- [React 19](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite 8](https://vite.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 💡 Funcionalidades
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- ✅ Listagem de agendamentos separados por período (Manhã, Tarde e Noite)
+- ✅ Adição de novos agendamentos via formulário na sidebar
+- ✅ Exclusão de agendamentos com botão de lixeira
+- ✅ Estado vazio por período quando não há agendamentos cadastrados
+- ✅ Tema escuro com identidade visual elegante
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🗂️ Estrutura do Projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+├── components/
+│   ├── Sidebar/          # Formulário de criação de agendamentos
+│   ├── ScheduleList/     # Container principal da listagem
+│   ├── SchedulePeriod/   # Seção de cada período do dia
+│   └── ScheduleCard/     # Card individual de agendamento
+├── data/
+│   └── mockAppointments.ts   # Dados iniciais simulados
+├── types/
+│   └── appointment.ts        # Interface TypeScript do agendamento
+├── utils/
+│   └── filterByPeriod.ts     # Lógica pura de filtragem por horário
+└── App.tsx
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚙️ Como rodar localmente
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Clone o repositório
+git clone https://github.com/joaobreno4/hairday-app.git
+
+# Acesse a pasta
+cd hairday-app
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
+npm run dev
 ```
+
+Acesse em: [http://localhost:5173](http://localhost:5173)
+
+---
+
+## 📐 Regras de Negócio
+
+| Período | Horário        |
+|---------|----------------|
+| Manhã   | 09:00 às 12:00 |
+| Tarde   | 13:00 às 18:00 |
+| Noite   | 19:00 às 21:00 |
+
+---
+
+## 📝 Licença
+
+Este projeto foi desenvolvido para fins educacionais.
